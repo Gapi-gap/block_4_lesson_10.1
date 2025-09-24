@@ -1,0 +1,5 @@
+# ninja log v6
+3	288	7804384404600251	CMakeFiles/my_first_cmake_project.dir/my_first_cmake_project.cpp.obj	638510c0c261126d
+288	382	7804384407456624	my_first_cmake_project.exe	477167a941f5f5ef
+10	312	7804384593664255	CMakeFiles/my_first_cmake_project.dir/my_first_cmake_project.cpp.obj	b670acca869bf222
+312	404	7804384596690199	my_first_cmake_project.exe	477167a941f5f5ef
